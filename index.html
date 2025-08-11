@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Minesweeper</h1>
+        
+        <div class="game-info">
+            <div class="info-item">
+                <span class="label">Mines:</span>
+                <span id="mines-count">10</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Time:</span>
+                <span id="timer">0</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Flags:</span>
+                <span id="flags-count">0</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="new-game-btn">New Game</button>
+            <select id="difficulty-select">
+                <option value="beginner">Beginner (9x9, 10 mines)</option>
+                <option value="intermediate">Intermediate (16x16, 40 mines)</option>
+                <option value="expert">Expert (16x30, 99 mines)</option>
+            </select>
+        </div>
+
+        <!-- Flag usage instructions -->
+        <div class="flag-instructions">
+            <h3>🚩 How to Use Flags</h3>
+            <div class="instruction-item">
+                <strong>Right-click</strong> on a cell to place a flag when you suspect it contains a mine
+            </div>
+            <div class="instruction-item">
+                <strong>Right-click again</strong> on a flagged cell to remove the flag if you change your mind
+            </div>
+            <div class="instruction-item">
+                <strong>Strategy:</strong> Use flags to mark known mine locations and help you plan your next moves
+            </div>
+        </div>
+
+        <div class="game-board" id="game-board">
+            <!-- Game board will be generated here -->
+        </div>
+
+        <div class="game-status" id="game-status"></div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="test.js"></script>
+</body>
+</html>
